@@ -1,16 +1,14 @@
-## Hi there 👋
+# hey, i'm priyanshu.
 
-<!--
-**priyanshuaa/priyanshuaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE undergrad @ University of Delhi.
 
-Here are some ideas to get you started:
+Just figuring things out and building cool stuff along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Currently learning. Always curious.*
+
+---
+
+[website](https://priyanshuraj.indevs.in/) /
+[linkedin](https://www.linkedin.com/in/priyanshuaa/) /
+[twitter](https://x.com/priyanshuaaaa) /
+[bluesky](https://bsky.app/profile/priyanshua.bsky.social)
