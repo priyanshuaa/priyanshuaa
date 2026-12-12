@@ -8,7 +8,8 @@ Just figuring things out and building cool stuff along the way.
 
 ---
 
-[website](https://priyanshuraj.indevs.in/) /
-[linkedin](https://www.linkedin.com/in/priyanshuaa/) /
-[twitter](https://x.com/xpriyanshua) /
-[bluesky](https://bsky.app/profile/priyanshua.bsky.social)
+[website](https://priyanshuaa.indevs.in/) ·
+[github](https://github.com/priyanshuaa) ·
+[linkedin](https://www.linkedin.com/in/priyanshuaa/) ·
+[x](https://x.com/xpriyanshuaa) ·
+[bluesky](https://bsky.app/profile/priyanshuaa.bsky.social)
